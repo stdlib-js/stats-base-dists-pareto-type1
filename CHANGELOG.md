@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-01)
+## Unreleased (2026-12-11)
 
 <section class="features">
 
@@ -20,9 +20,9 @@
 
 ### Closed Issues
 
-A total of 2 issues were closed in this release:
+A total of 3 issues were closed in this release:
 
-[#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#10662](https://github.com/stdlib-js/stdlib/issues/10662)
+[#3861](https://github.com/stdlib-js/stdlib/issues/3861), [#10662](https://github.com/stdlib-js/stdlib/issues/10662), [#17210](https://github.com/stdlib-js/stdlib/issues/17210)
 
 </section>
 
@@ -34,6 +34,11 @@ A total of 2 issues were closed in this release:
 
 <details>
 
+-   [`c0af9af`](https://github.com/stdlib-js/stdlib/commit/c0af9af825489ba9af800ad3ca0f05bb6361a2ef) - **docs:** update examples [(#17334)](https://github.com/stdlib-js/stdlib/pull/17334) _(by stdlib-bot)_
+-   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
+-   [`218a084`](https://github.com/stdlib-js/stdlib/commit/218a08402887537bac9fa9b0fd472702c35116d5) - **docs:** align return annotation [(#17211)](https://github.com/stdlib-js/stdlib/pull/17211) _(by Aditya Pandey)_
+-   [`5912df8`](https://github.com/stdlib-js/stdlib/commit/5912df8bf62b09496e379dfb505ad3c1ad48fb0c) - **docs:** fix negative zero return annotations in `stats/base/dists/*` [(#17007)](https://github.com/stdlib-js/stdlib/pull/17007) _(by Philipp Burckhardt)_
+-   [`70d5a6e`](https://github.com/stdlib-js/stdlib/commit/70d5a6e8cc4c89bd2a0f85b6556c501059457afc) - **docs:** fix return annotations [(#16992)](https://github.com/stdlib-js/stdlib/pull/16992) _(by Philipp Burckhardt)_
 -   [`72cf0ed`](https://github.com/stdlib-js/stdlib/commit/72cf0edb51bfc20fe9b644fb64de03242f01966d) - **docs:** fix incorrect return annotations [(#15830)](https://github.com/stdlib-js/stdlib/pull/15830) _(by anee3)_
 -   [`acab9e2`](https://github.com/stdlib-js/stdlib/commit/acab9e2276eb872310b4f84a4f0c5ffad0792280) - **test:** migrate `stats/base/dists/pareto-type1/variance` to ULP-based assertions [(#15645)](https://github.com/stdlib-js/stdlib/pull/15645) _(by Devansh Patel)_
 -   [`455f0d5`](https://github.com/stdlib-js/stdlib/commit/455f0d52ac8f65c1ceb8113b5a995ee6f6888e22) - **test:** migrate `stats/base/dists/pareto-type1/stdev` to ULP-based assertions [(#15532)](https://github.com/stdlib-js/stdlib/pull/15532) _(by Devansh Patel)_
@@ -78,8 +83,9 @@ A total of 2 issues were closed in this release:
 
 ### Contributors
 
-A total of 8 people contributed to this release. Thank you to the following contributors:
+A total of 9 people contributed to this release. Thank you to the following contributors:
 
+-   Aditya Pandey
 -   Athan Reines
 -   Devansh Patel
 -   Om-A-osc
