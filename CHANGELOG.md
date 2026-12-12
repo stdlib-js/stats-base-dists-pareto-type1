@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-11)
+## Unreleased (2026-12-12)
 
 <section class="features">
 
@@ -34,6 +34,14 @@ A total of 3 issues were closed in this release:
 
 <details>
 
+-   [`cd1a241`](https://github.com/stdlib-js/stdlib/commit/cd1a241a0de35341acf5e0af4d35548fea6a58eb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/kurtosis` [(#17338)](https://github.com/stdlib-js/stdlib/pull/17338) _(by Razeen Shaheed)_
+-   [`81a6f14`](https://github.com/stdlib-js/stdlib/commit/81a6f14a01ae6234c1b08273c6a5864513b7eacb) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/logpdf` [(#17339)](https://github.com/stdlib-js/stdlib/pull/17339) _(by Razeen Shaheed)_
+-   [`216d146`](https://github.com/stdlib-js/stdlib/commit/216d1464dc0c1998a53c88b13b34d6fb77aaab80) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/mean` [(#17340)](https://github.com/stdlib-js/stdlib/pull/17340) _(by Razeen Shaheed)_
+-   [`6658c49`](https://github.com/stdlib-js/stdlib/commit/6658c49f8d767a1f7bb813d299c76c6bf0bc3f03) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/median` [(#17341)](https://github.com/stdlib-js/stdlib/pull/17341) _(by Razeen Shaheed)_
+-   [`385c655`](https://github.com/stdlib-js/stdlib/commit/385c6559f08f33cc7aa46ace13ff2106fa5747f8) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/mode` [(#17342)](https://github.com/stdlib-js/stdlib/pull/17342) _(by Razeen Shaheed)_
+-   [`3bf0dce`](https://github.com/stdlib-js/stdlib/commit/3bf0dcebc6586307eddde0dceec1abe6f3d4b728) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/skewness` [(#17343)](https://github.com/stdlib-js/stdlib/pull/17343) _(by Razeen Shaheed)_
+-   [`97937e9`](https://github.com/stdlib-js/stdlib/commit/97937e93e8cf27fc11677e03d316ab9b12978e7b) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/variance` [(#17344)](https://github.com/stdlib-js/stdlib/pull/17344) _(by Razeen Shaheed)_
+-   [`02f427e`](https://github.com/stdlib-js/stdlib/commit/02f427eeb6f6bc086538fd31eb060a7ce35987ce) - **refactor:** use `constants/float64/nan` in `stats/base/dists/pareto-type1/entropy` [(#17337)](https://github.com/stdlib-js/stdlib/pull/17337) _(by Razeen Shaheed)_
 -   [`c0af9af`](https://github.com/stdlib-js/stdlib/commit/c0af9af825489ba9af800ad3ca0f05bb6361a2ef) - **docs:** update examples [(#17334)](https://github.com/stdlib-js/stdlib/pull/17334) _(by stdlib-bot)_
 -   [`c88f8cc`](https://github.com/stdlib-js/stdlib/commit/c88f8cc1615cb606522a19004cd8246a5a680fdd) - **chore:** clean-up [(#17296)](https://github.com/stdlib-js/stdlib/pull/17296) _(by Philipp Burckhardt)_
 -   [`218a084`](https://github.com/stdlib-js/stdlib/commit/218a08402887537bac9fa9b0fd472702c35116d5) - **docs:** align return annotation [(#17211)](https://github.com/stdlib-js/stdlib/pull/17211) _(by Aditya Pandey)_
@@ -83,7 +91,7 @@ A total of 3 issues were closed in this release:
 
 ### Contributors
 
-A total of 9 people contributed to this release. Thank you to the following contributors:
+A total of 10 people contributed to this release. Thank you to the following contributors:
 
 -   Aditya Pandey
 -   Athan Reines
@@ -91,6 +99,7 @@ A total of 9 people contributed to this release. Thank you to the following cont
 -   Om-A-osc
 -   Partha Das
 -   Philipp Burckhardt
+-   Razeen Shaheed
 -   Siddhartha Mondal
 -   Vishal Gaikwad
 -   anee3
